@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>SiliStrap</title>
+    <item>
+      <title>Version 2.17.1</title>
+      <pubDate>Fri, 11 Dec 2026 18:55:36 GMT</pubDate>
+      <sparkle:version>202612111854</sparkle:version>
+      <sparkle:shortVersionString>2.17.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What&#x27;s new</p><ul><li>🔄 SiliStrap now updates itself, but never while Roblox is open. Updates wait until you close Roblox and step away for 5 minutes</li><li>🎯 Fixed the FPS cap: Roblox stopped reading the old FPS flag, so SiliStrap now sets Roblox&#x27;s own Maximum Frame Rate</li><li>📈 See your own stats in Settings: time played, Performance Mode time, Roblox launches and a weekly chart</li><li>📊 Optional anonymous usage stats to help improve SiliStrap, and they unlock your stats (turn off anytime in Settings)</li><li>⚙️ New in Settings: Check for Updates and automatic install</li></ul><p>Install</p><p>Download SiliStrap-2.17.1.dmg, drag SiliStrap into Applications, and open it. If macOS says it can&#x27;t verify the app, open System Settings → Privacy &amp; Security and click &quot;Open Anyway&quot;.</p><p>Requires macOS 13 Ventura or newer. Works on Apple silicon and Intel Macs.</p><p>This is the last version you need to download by hand. From now on SiliStrap updates itself.</p>]]></description>
+      <enclosure url="https://github.com/sarg-dev/SiliStrap-releases/releases/download/v2.17.1/SiliStrap-2.17.1.zip" type="application/octet-stream" sparkle:edSignature="r0cqcMPzKa0fd/H7nwTNr2o0MUj1IYxeAdXSDI0XQC0qHx2IJPxHU0buQyna+DY26YqNGJkBAhZZCD6mFABiBw==" length="4270127" />
+    </item>
   </channel>
 </rss>
