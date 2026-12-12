@@ -3,6 +3,15 @@
   <channel>
     <title>SiliStrap</title>
     <item>
+      <title>Version 2.17.3</title>
+      <pubDate>Sat, 12 Dec 2026 22:56:45 GMT</pubDate>
+      <sparkle:version>202612122255</sparkle:version>
+      <sparkle:shortVersionString>2.17.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Smoother FPS update 🚀 (2.17.3)</p><ul><li>🎨 New app icon</li><li>🎯 Fixed FPS spikes and inconsistent frame rates caused by the old No Textures preset. It&#x27;s been removed.</li><li>⚙️ New: **Use FastFlags** toggle. Flags are now off by default, so Roblox runs with its own settings unless you turn them on. Your FPS cap still works either way.</li><li>✨ New built-in presets: **Light** and **Performance**</li><li>🛠️ UX tweaks and fixes</li></ul>]]></description>
+      <enclosure url="https://github.com/sarg-dev/SiliStrap-releases/releases/download/v2.17.3/SiliStrap-2.17.3.zip" type="application/octet-stream" sparkle:edSignature="UkDwc4DQkZ220j/+bpMSNbPo0TfX2d8a5uGNr6hvXw08GgjAagNff/LEWwyQJiLOhD6uPgP5Er6QhBGMp/V/BA==" length="4421102" />
+    </item>
+    <item>
       <title>Version 2.17.2</title>
       <pubDate>Fri, 11 Dec 2026 19:13:38 GMT</pubDate>
       <sparkle:version>202612111912</sparkle:version>
